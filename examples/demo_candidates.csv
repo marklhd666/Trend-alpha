@@ -1,0 +1,7 @@
+product_id,product_name,snapshot_date,china_metric,china_prior_7d,china_recent_7d,china_evidence,local_panel,local_sellers,local_evidence
+A,Demo A,2026-01-01,SYNTHETIC,20,100,demo,PANEL_DEMO,1,demo
+B,Demo B,2026-01-01,SYNTHETIC,20,80,demo,PANEL_DEMO,2,demo
+C,Demo C,2026-01-01,SYNTHETIC,100,110,demo,PANEL_DEMO,20,demo
+D,Demo D,2026-01-01,SYNTHETIC,100,120,demo,PANEL_DEMO,15,demo
+E,Demo E,2026-01-01,SYNTHETIC,40,60,demo,PANEL_DEMO,3,demo
+F,Demo F,2026-01-01,SYNTHETIC,50,40,demo,PANEL_DEMO,4,demo
